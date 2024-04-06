@@ -1,7 +1,7 @@
 - Source: https://github.com/nashtech-garage/yas
 - Using docker run command
 ```powershell
-PS> docker run --name identity -p 8880:8080 -e KEYCLOAK_ADMIN=admin -e KEYCLOAK_ADMIN_PASSWORD=admin quay.io/keycloak/keycloak:24.0.1 start-dev
+PS> docker run -p 8880:8080 -e KEYCLOAK_ADMIN=admin -e KEYCLOAK_ADMIN_PASSWORD=admin quay.io/keycloak/keycloak:24.0.1 start-dev
 ```
 - Using docker-compose command(soon):  
 
